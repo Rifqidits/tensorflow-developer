@@ -18,10 +18,10 @@ CNN means convolutional neural network, a type of model made for images.
 
 | Notebook | What it does | Exercise |
 |---|---|---|
-| [cnn_for_cats_dogs](cnn-tensorflow/cnn-for-cats-dogs/cnn_for_cats_dogs.ipynb) | Tells cat photos from dog photos with a CNN. | Filled in |
-| [tackle_overfitting_data_augmentation](cnn-tensorflow/tackle-overfitting-data-augmentation/tackle_overfitting_data_augmentation.ipynb) | Changes training photos at random so the model does not only memorize them. | Filled in |
-| [transfer_learning](cnn-tensorflow/transfer-learning/transfer_learning.ipynb) | Reuses a model called InceptionV3 to tell horses from humans. | Filled in |
-| [multiclass_classification](cnn-tensorflow/multiclass-classification/multiclass_classification.ipynb) | Reads sign language letters from small pictures of hands. | Filled in |
+| [cnn_for_cats_dogs](cnn/cnn-for-cats-dogs/cnn_for_cats_dogs.ipynb) | Tells cat photos from dog photos with a CNN. | Filled in |
+| [tackle_overfitting_data_augmentation](cnn/tackle-overfitting-data-augmentation/tackle_overfitting_data_augmentation.ipynb) | Changes training photos at random so the model does not only memorize them. | Filled in |
+| [transfer_learning](cnn/transfer-learning/transfer_learning.ipynb) | Reuses a model called InceptionV3 to tell horses from humans. | Filled in |
+| [multiclass_classification](cnn/multiclass-classification/multiclass_classification.ipynb) | Reads sign language letters from small pictures of hands. | Filled in |
 | [predicting_the_next_word](natural-language-processing/predicting_the_next_word.ipynb) | Learns from Shakespeare's sonnets to guess the next word. | Filled in |
 
 ## Credit and license
