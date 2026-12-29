@@ -1,7 +1,7 @@
 # tensorflow-developer
 
-TensorFlow exercises from Bangkit Academy, done on Coursera. TensorFlow is a
-Python library for building machine learning models.
+TensorFlow exercises, done on Coursera. TensorFlow is a Python library for
+building machine learning models.
 
 A notebook is a file that holds code, notes and results together.
 
