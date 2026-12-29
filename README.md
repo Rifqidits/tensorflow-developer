@@ -1,69 +1,29 @@
 # tensorflow-developer
 
-Implementations from the TensorFlow Developer Certificate curriculum — covering convolutional neural networks, image classification, and natural language processing with TensorFlow/Keras.
+TensorFlow exercises from Bangkit Academy, done on Coursera. TensorFlow is a
+Python library for building machine learning models.
 
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat&logo=jupyter&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat)
+A notebook is a file that holds code, notes and results together.
 
----
+## Status
 
-## Overview
+This repo is a reading archive. You can read the code and saved results on
+GitHub. The notebooks were written for Google Colab, a website that runs
+notebooks. They download data from the internet. Running them again has not been
+tested.
 
-This repository contains notebook implementations organized around the core TensorFlow Developer Certificate topics. Each notebook focuses on building, training, and evaluating models using TensorFlow 2.x and the Keras API.
+## Notebooks
 
----
+CNN means convolutional neural network, a type of model made for images.
 
-## Repository Structure
+| Notebook | What it does | Exercise |
+|---|---|---|
+| [cnn_for_cats_dogs](cnn-tensorflow/cnn-for-cats-dogs/cnn_for_cats_dogs.ipynb) | Tells cat photos from dog photos with a CNN. | Filled in |
+| [tackle_overfitting_data_augmentation](cnn-tensorflow/tackle-overfitting-data-augmentation/tackle_overfitting_data_augmentation.ipynb) | Changes training photos at random so the model does not only memorize them. | Filled in |
+| [transfer_learning](cnn-tensorflow/transfer-learning/transfer_learning.ipynb) | Reuses a model called InceptionV3 to tell horses from humans. | Filled in |
+| [multiclass_classification](cnn-tensorflow/multiclass-classification/multiclass_classification.ipynb) | Reads sign language letters from small pictures of hands. | Filled in |
+| [predicting_the_next_word](natural-language-processing/predicting_the_next_word.ipynb) | Learns from Shakespeare's sonnets to guess the next word. | Filled in |
 
-```
-tensorflow-developer/
-├── cnn-tensorflow/
-│   ├── cnn-for-cats-dogs/
-│   │   └── cnn_for_cats_dogs.ipynb           # Binary image classification with CNN
-│   ├── multiclass-classification/
-│   │   └── multiclass_classification.ipynb   # Softmax output, categorical cross-entropy
-│   ├── tackle-overfitting-data-augmentation/
-│   │   └── tackle_overfitting_data_augmentation.ipynb  # Dropout, augmentation
-│   └── transfer-learning/
-│       └── transfer_learning.ipynb           # Fine-tuning pretrained models
-└── natural-language-processing/
-    └── predicting_the_next_word.ipynb        # Tokenization, embedding, LSTM language model
-```
+## Credit and license
 
----
-
-## Topics Covered
-
-| Module | Techniques |
-|--------|-----------|
-| **CNN — Binary Classification** | Conv2D, MaxPooling, sigmoid output, binary cross-entropy |
-| **CNN — Multiclass** | Softmax, categorical cross-entropy, one-hot encoding |
-| **Overfitting & Augmentation** | Dropout, ImageDataGenerator, L2 regularization |
-| **Transfer Learning** | Feature extraction, fine-tuning, frozen layers |
-| **NLP** | Tokenizer, padding, word embeddings, LSTM, next-word prediction |
-
----
-
-## Getting Started
-
-### Prerequisites
-
-- Python 3.10+
-- TensorFlow 2.x
-
-### Installation
-
-```bash
-git clone https://github.com/Rifqidits/tensorflow-developer.git
-cd tensorflow-developer
-pip install -r requirements.txt
-jupyter notebook
-```
-
----
-
-## License
-
-MIT License — see [LICENSE](LICENSE) for details.
+Course material belongs to its original authors. See [LICENSE](LICENSE).
